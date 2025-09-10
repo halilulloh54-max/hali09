@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Mulish';
+}
+
+body {
+    background-color: #f1f1f1;
+}
+
+
+.container {
+
+    max-width: 1200px;
+    margin: auto;
+
+
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+}
+
+.nav__list {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+
+.nav__list a {
+    color: #606060;
+    font-family: Mulish;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    transition: 0.5s;
+}
+
+.nav__list a:hover {
+    font-weight: 700;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    border-radius: 4px;
+    padding: 6px;
+}
+
+.header__content {
+    display: flex;
+    align-items: center;
+    margin-top: 91px;
+    justify-content: space-between;
+}
+
+.header__text {
+    width: 440px;
+}
+
+.header__text h2 {
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 56px;
+    letter-spacing: 0%;
+}
+
+.header__text p {
+    font-weight: 300;
+    font-size: 19px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #7d7987;
+    margin-bottom: 50px;
+}
+
+.header__img {
+    max-width: 500px;
+    height: 500px;
+}
+
+.btn {
+    border: 1px solid #458ff6;
+    border-radius: 55px;
+    padding: 16px 55px;
+    color: #458ff6;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background-color: #458ff6;
+    color: white;
+}
+
+.text {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+
+.p {
+    display: flex;
+    justify-content: center;
+    margin: 30px;
+}
+
+.card {
+    width: 380px;
+    background-color: #cacccd;
+    border-radius: 20px;
+    padding-right: 56px;
+    padding-left: 39px;
+    padding-top: 71px;
+    padding-bottom: 32px;
+    height: 380px;
+
+}
+
+.card h1 {
+    padding-top: 41px;
+    padding-bottom: 12px;
+
+
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 21px;
+
+}
+
+.card:hover {
+    color: white;
+    background-color: #458ff6;
+    transition: 0.5s;
+}
+
+.btnn {
+    border: 1px solid #458ff6;
+    border-radius: 55px;
+    padding: 16px 55px;
+    color: #458ff6;
+    transition: 0.5s;
+}
+
+.btnn:hover {
+    background-color: #458ff6;
+    color: white;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    padding-top: 32px;
+}
+
+.main__content {
+    display: flex;
+    align-items: center;
+    margin-top: 91px;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+}
+
+.main__text {
+    width: 440px;
+}
+
+.main__text h2 {
+    font-weight: 700;
+    font-size: 45px;
+    line-height: 56px;
+    letter-spacing: 0%;
+    padding-bottom: 63px;
+}
+
+.main__text p {
+    font-weight: 300;
+    font-size: 19px;
+    line-height: 32px;
+    letter-spacing: 0%;
+    color: #7d7987;
+    margin-bottom: 50px;
+}
+
+.main__img {
+    max-width: 500px;
+    height: 500px;
+}
+
+.children__content {
+    background-color: white;
+    width: 380px;
+    height: 516px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+
+
+}
+
+.center__content h2 {
+    padding-top: 152px;
+    padding-bottom: 110px;
+    padding-left: 400px;
+    padding-right: 400px;
+}
+
+.children__content p {
+
+    height: 84px;
+    padding-top: 10px;
+    padding-left: 30px;
+    padding-bottom: 18px;
+    padding-right: 84px;
+}
+
+.children__content h5 {
+    color: #4089ED;
+    padding-top: 18px;
+    padding-left: 30px;
+    padding-bottom: 42px;
+    padding-right: 263px;
+}
+
+.parent__content {
+    display: flex;
+    gap: 20px;
+}
+
+.children__content h3 {
+    padding-top: 30px;
+    padding-left: 30px;
+    width: 251px;
+}
+
+.last__content {
+    background-color: #5A98F2;
+    height: 432px;
+    margin-top: 230px;
+    display: flex;
+    justify-content: center;
+    color: white;
+}
+
+.last__center {
+    width: 1180px;
+    padding: 159px;
+    margin-left: 5px;
+    align-items: center;
+}
+
+.last__center p{
+    width: 300px;
+    padding-top: 17px;
+    padding-bottom: 131px;  
+}
+
+.ul{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.navbar{
+    display: flex;
+    gap: 170px;
+    padding-top: 170px;
+    padding-bottom: 172px;
+    margin-right: 220px;
+}
